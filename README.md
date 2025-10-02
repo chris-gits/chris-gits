@@ -1,8 +1,6 @@
 # `Hello, World! _`
 
-### 📔 About Me
-
-My name is Chris and I'm currently majoring in Computer Science with a concentration in Software Engineering at the University of Illinois - Chicago. I am incredibly driven to bring a fresh new perspective to any situation that may come my way. Whether it be on campus, with community, or alongside a team, I am passionate about working alongside diverse teams to develop innovative solutions to everyday problems. Thank you for visiting my profile and I will be more than glad to answer any questions you might have!
+### 📮 Contacts
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christian-alexander-marrero-464710334/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christianmarrerose@gmail.com)
