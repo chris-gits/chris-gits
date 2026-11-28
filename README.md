@@ -1,15 +1,17 @@
-# `Hello, World! _`
-
-Hello, World! I'm Christian (or Chris) and I'm currently enrolled as a Computer Science student at the University of Illinois Chicago. I'm interested in Cloud Infrastructure, AI/ML, and emerging LLM technologies. You can find my contacts below and feel free to browse some of my projects!
-
-### 📮 Contacts
+# chris@uic:~$ ./intro.sh
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camarrero)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chris.amarre@gmail.com)
 [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@CXL)
 
-### 🛠️ Software & Tools
-##### Languages
+I'm Christian (or Chris) and I'm currently enrolled as a Computer Science student at the [University of Illinois Chicago](https://www.uic.edu). I'm interested in Cloud Infrastructure, AI/ML, and emerging LLM technologies. Feel free to browse some of my [projects](https://github.com/chris-gits?tab=repositories&q=&type=public&language=&sort=stargazers)!
+
+<br>
+
+## 🛠️ Software & Tools
+
+### Languages
+
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge)](#)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=for-the-badge)](#)
 [![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=fff&style=for-the-badge)](#)
@@ -22,17 +24,25 @@ Hello, World! I'm Christian (or Chris) and I'm currently enrolled as a Computer 
 [![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?logo=lua&logoColor=white&style=for-the-badge)](#)
 [![Scratch](https://img.shields.io/badge/Scratch-4D97FF?logo=scratch&logoColor=fff&style=for-the-badge)](#)
 [![YAML](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff&style=for-the-badge)](#)
-##### Frameworks
+
+### Frameworks
+
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff&style=for-the-badge)](#)
 [![Django](https://img.shields.io/badge/Django-%23092E20.svg?logo=django&logoColor=white&style=for-the-badge)](#)
 [![Flask](https://img.shields.io/badge/Flask-000?logo=flask&logoColor=fff&style=for-the-badge)](#)
-##### Package Managers
+
+### Package Managers
+
 [![Chocolatey](https://img.shields.io/badge/Chocolatey-80B5E3?logo=chocolatey&logoColor=fff&style=for-the-badge)](#)
 [![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?logo=homebrew&logoColor=fff&style=for-the-badge)](#)
 [![PyPI](https://img.shields.io/badge/PyPI-3775A9?logo=pypi&logoColor=fff&style=for-the-badge)](#)
 [![Pacman](https://img.shields.io/badge/Pacman-%232B90D9?logo=archlinux&logoColor=fff&style=for-the-badge)](#)
 [![Yay](https://img.shields.io/badge/Yay-%232B90D9?logo=archlinux&logoColor=fff&style=for-the-badge)](#)
-##### CI/CD
+
+### CI/CD
+
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=for-the-badge)](#)
-##### Misc.
+
+### Misc.
+
 [![Sass](https://img.shields.io/badge/Sass-C69?logo=sass&logoColor=fff&style=for-the-badge)](#)
