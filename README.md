@@ -1,5 +1,7 @@
 # `Hello, World! _`
 
+Hello, World! I'm Christian (or Chris) and I'm currently enrolled as a Computer Science student at the University of Illinois Chicago. I'm interested in Cloud Infrastructure, AI/ML, and emerging LLM technologies. You can find my contacts below and feel free to browse some of my projects!
+
 ### 📮 Contacts
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camarrero)
