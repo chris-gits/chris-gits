@@ -4,7 +4,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chris.amarre@gmail.com)
 [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@CXL)
 
-I'm Christian (or Chris) and I'm currently enrolled as a Computer Science student at the [University of Illinois Chicago](https://www.uic.edu). I'm interested in Cloud Infrastructure, AI/ML, and emerging LLM technologies. Feel free to browse some of my [projects](https://github.com/chris-gits?tab=repositories&q=&type=public&language=&sort=stargazers)!
+My name is Christian (or Chris) and I'm currently pursuing a path in Software Engineering at the [University of Illinois Chicago](https://www.uic.edu) (intend to graduate May of 2029). I'm interested in Cloud Infrastructure, AI/ML, and emerging LLM technologies. Most of my current projects are written in Python or C++, but I'm a big Rust advocate who wants to further my crustacean skills! Feel free to browse some of my [projects](https://github.com/chris-gits?tab=repositories&q=&type=public&language=&sort=stargazers)!
 
 <br>
 
